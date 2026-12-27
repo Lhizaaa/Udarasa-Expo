@@ -36,7 +36,7 @@ Data yang belum ada dilewati. Aturan ini belum diuji secara klinis.
 
 | Bagian | Isi | Penanggung jawab |
 |---|---|---|
-| 1. Fondasi | Navigasi, tema, pengaturan, Onboarding, Profil, penyambung antarbagian | (isi nama dan NIM) |
+| 1. Fondasi | Navigasi, tema, pengaturan, Onboarding, Profil, penyambung antarbagian | (Azhar Rasyid WIsnadi 23523051) |
 | 2. Pencatatan | Ukur Napas, Catat Obat, database Room | (isi nama dan NIM) |
 | 3. Polusi | Halaman Polusi, data Open-Meteo, lokasi, waktu aman keluar | (isi nama dan NIM) |
 | 4. Penilaian Risiko | Cek Gejala, pohon keputusan, Hasil Cek, Riwayat | (isi nama dan NIM) |
